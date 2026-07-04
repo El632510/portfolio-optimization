@@ -5,5 +5,10 @@ matplotlib
 seaborn
 statsmodels
 scipy
+pmdarima
+scikit-learn
+tensorflow
+PyPortfolioOpt
+tabulate
 jupyter
-
+pytest
