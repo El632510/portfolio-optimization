@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+.env
+.pytest_cache/
+*.egg-info/
+# Ignore all files inside the data directory
+data/**/*
+
+# Except for .gitkeep files (so the folder structure stays on GitHub)
+!data/**/.gitkeep
