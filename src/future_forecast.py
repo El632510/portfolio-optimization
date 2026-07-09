@@ -4,8 +4,8 @@ import joblib
 from tensorflow.keras.models import load_model
 
 LOOKBACK = 60
-FORECAST_HORIZON = 126
-MC_SAMPLES = 50
+FORECAST_HORIZON = 189
+MC_SAMPLES = 200
 
 
 def load_artifacts(model_path, scaler_path):
